@@ -1,0 +1,14 @@
+{
+  "name": "framecast",
+  "version": "0.1.0",
+  "description": "Spiegelt den iPhone-Bildschirm per AirPlay in ein Fenster mit Geräterahmen.",
+  "private": true,
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

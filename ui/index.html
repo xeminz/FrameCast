@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>FrameCast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="style-island">
+  <div class="device" id="device">
+    <div class="btn side-left b1"></div>
+    <div class="btn side-left b2"></div>
+    <div class="btn side-left b3"></div>
+    <div class="btn side-right b4"></div>
+
+    <div class="screen" id="screen">
+      <img id="video" alt="" draggable="false">
+
+      <div class="idle" id="idle">
+        <div class="idle-time" id="clock">--:--</div>
+        <div class="idle-card">
+          <div class="idle-title">Bildschirm spiegeln</div>
+          <ol>
+            <li>iPhone und PC im selben WLAN</li>
+            <li>Kontrollzentrum öffnen</li>
+            <li><b>Bildschirmsynchronisierung</b> tippen</li>
+            <li><b id="receiver-name">FrameCast</b> wählen</li>
+          </ol>
+        </div>
+        <div class="idle-status" id="status">AirPlay-Empfänger startet …</div>
+      </div>
+
+      <div class="island" aria-hidden="true"></div>
+      <div class="notch" aria-hidden="true"></div>
+    </div>
+
+    <div class="home-button" aria-hidden="true"></div>
+  </div>
+
+  <div class="toolbar">
+    <span class="bt" id="bt" title="Bluetooth">● Bluetooth: –</span>
+    <span class="spacer"></span>
+    <button id="pin" title="Immer im Vordergrund">📌</button>
+    <button id="min" title="Minimieren">–</button>
+    <button id="close" title="Schließen">✕</button>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

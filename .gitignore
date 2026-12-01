@@ -1,0 +1,6 @@
+node_modules/
+src-tauri/target/
+src-tauri/gen/
+# Lokaler Build-Pfad (enthält einen persönlichen Pfad)
+src-tauri/.cargo/
+*.exe
